@@ -6,6 +6,11 @@
             "matchPackageNames": ["net.kyori:adventure-{/,}**"],
             "matchUpdateTypes": ["major"],
             "enabled": false
+        },
+        {
+            "description": "Releases only: Skript also publishes test builds such as 2.18.0-feature-docs-overhaul, and deletes them again.",
+            "matchPackageNames": ["com.github.SkriptLang:Skript"],
+            "allowedVersions": "/^\\d+\\.\\d+\\.\\d+$/"
         }
     ]
 }
