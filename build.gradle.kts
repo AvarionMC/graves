@@ -115,7 +115,7 @@ dependencies {
     compileOnly("org.jetbrains:annotations:26.1.0")
     implementation("de.tr7zw:item-nbt-api-plugin:2.16.1")
     compileOnly("net.coreprotect:coreprotect:25.0")
-    compileOnly("com.github.Xyness:SimpleClaimSystem:1.13.6")
+    compileOnly("com.github.Xyness:SimpleClaimSystem:1.14.2")
 }
 
 tasks.processResources {
